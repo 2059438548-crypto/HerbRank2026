@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "data/items.csv": "33dfa5ac8db3ee3de672a4a602d00d7d24e0c378265004dd30fbd60513ff77db",
+    "data/symptoms.csv": "35bfa881cce8409b5922afc1804015269928c3cf84673b6620b1b4f0fe6f1141",
+    "data/user_features.csv": "71d69954b96f8b3463e7fbc58b12d3b8ed460301be7d27677c846f22c5a52b7c",
+    "data/test.csv": "5af1c1621e7c8547a0e2a513fc3d57a21ffdf9f6dc9423158540028e087439dc",
+    "data/train_interactions.csv": "bd5f46e52877b32c3ea540bb666f3c51bec4490f9c3b5314a610a7418838d40c",
+    "features/symptom_bge.npz": "48a060c89bb0724b373f28eb75e80c5392d20f474c3d11aa6ab01f8c42501053"
+  },
+  "training_rows": 27012,
+  "test_rows": 6753,
+  "order_band": [
+    11.0,
+    25.0
+  ],
+  "predictions": {
+    "submission.csv": "ae4351ac617a88f19488cdc0f25faa33adca44e8d20ca4e0a2fd9f7671e74643",
+    "stable.csv": "f3508f967adf973dde2262b9fbbf7c3f756e4b4afd3ff9821d244f4de78e3958",
+    "transfer.csv": "8814043b6d30da9e96a516ac0a904dea8016b8069b5f33b894ffb482d79f8187"
+  }
+}
